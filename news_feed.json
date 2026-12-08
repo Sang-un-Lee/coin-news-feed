@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08 08:49 (한국시간)",
+ "updated": "2026-12-08 14:52 (한국시간)",
  "items": [
   {
    "id": "binance-hack-2026-10-29",
@@ -186,6 +186,66 @@
    "expires": "2026-12-15",
    "stats_ko": "비트코인 약 -15%(약 4만 5천 달러, 한때 4만 2천 달러 아래) · 이더리움 -14% · BNB -17% · XRP -16% · 솔라나 -18% · 하루 청산 약 36억 달러 · 공포·탐욕 지수 3",
    "updated": "2026-12-05 14:48 (한국시간)"
+  },
+  {
+   "id": "hei-spot-delist-2026-12-22",
+   "scope": "coin",
+   "symbol": "HEIUSDT",
+   "level": 5,
+   "category": "spot_delist",
+   "title_ko": "Heima(HEI) — 바이낸스 현물 상장폐지 예고 (12월 22일)",
+   "summary_ko": "바이낸스가 12월 8일 Heima(HEI)을 12월 22일 03:00(세계표준시, 한국시간 낮 12시)에 현물 거래에서 빼겠다고 발표했습니다. 같은 공지에서 GLMR·GNS·HEI·MOVR 네 코인이 함께 상장폐지되며, 선물 계약도 12월 14일 09:00(세계표준시)에 강제로 정리됩니다. 상장폐지 날까지 이 종목을 크게 감점합니다.",
+   "url": "https://www.binance.com/en/support/announcement/detail/a9b5f94d2f3b4c8c9acf1ce01aae75de",
+   "source": "Binance 공지",
+   "since": "2026-12-08",
+   "expires": "2026-12-22",
+   "stats_ko": "현물 거래 종료 12/22 03:00 · 선물 새 진입 금지 12/14 08:30 · 선물 정리 12/14 09:00 · 출금 가능 2027/2/21까지 (시간은 세계표준시)",
+   "updated": "2026-12-08 14:52 (한국시간)"
+  },
+  {
+   "id": "hei-futures-delist-2026-12-14",
+   "scope": "coin",
+   "symbol": "HEIUSDT",
+   "level": 0,
+   "category": "futures_delist",
+   "title_ko": "Heima(HEI) — 바이낸스 선물 12월 14일 정리(상장폐지)",
+   "summary_ko": "바이낸스가 Heima(HEI) 현물 상장폐지에 맞춰 선물 계약의 모든 포지션을 12월 14일 09:00(세계표준시, 한국시간 18시)에 자동으로 정리하고 없앤다고 밝혔습니다. 08:30부터는 새 포지션을 열 수 없습니다. 기록용 항목입니다.",
+   "url": "https://www.binance.com/en/support/announcement/detail/a9b5f94d2f3b4c8c9acf1ce01aae75de",
+   "source": "Binance 공지",
+   "since": "2026-12-08",
+   "expires": "2026-12-14",
+   "stats_ko": "새 진입 금지 12/14 08:30 · 자동 정리 12/14 09:00 (세계표준시)",
+   "updated": "2026-12-08 14:52 (한국시간)"
+  },
+  {
+   "id": "movr-spot-delist-2026-12-22",
+   "scope": "coin",
+   "symbol": "MOVRUSDT",
+   "level": 5,
+   "category": "spot_delist",
+   "title_ko": "Moonriver(MOVR) — 바이낸스 현물 상장폐지 예고 (12월 22일)",
+   "summary_ko": "바이낸스가 12월 8일 Moonriver(MOVR)을 12월 22일 03:00(세계표준시, 한국시간 낮 12시)에 현물 거래에서 빼겠다고 발표했습니다. 같은 공지에서 GLMR·GNS·HEI·MOVR 네 코인이 함께 상장폐지되며, 선물 계약도 12월 14일 09:00(세계표준시)에 강제로 정리됩니다. 상장폐지 날까지 이 종목을 크게 감점합니다.",
+   "url": "https://www.binance.com/en/support/announcement/detail/a9b5f94d2f3b4c8c9acf1ce01aae75de",
+   "source": "Binance 공지",
+   "since": "2026-12-08",
+   "expires": "2026-12-22",
+   "stats_ko": "현물 거래 종료 12/22 03:00 · 선물 새 진입 금지 12/14 08:30 · 선물 정리 12/14 09:00 · 출금 가능 2027/2/21까지 (시간은 세계표준시)",
+   "updated": "2026-12-08 14:52 (한국시간)"
+  },
+  {
+   "id": "movr-futures-delist-2026-12-14",
+   "scope": "coin",
+   "symbol": "MOVRUSDT",
+   "level": 0,
+   "category": "futures_delist",
+   "title_ko": "Moonriver(MOVR) — 바이낸스 선물 12월 14일 정리(상장폐지)",
+   "summary_ko": "바이낸스가 Moonriver(MOVR) 현물 상장폐지에 맞춰 선물 계약의 모든 포지션을 12월 14일 09:00(세계표준시, 한국시간 18시)에 자동으로 정리하고 없앤다고 밝혔습니다. 08:30부터는 새 포지션을 열 수 없습니다. 기록용 항목입니다.",
+   "url": "https://www.binance.com/en/support/announcement/detail/a9b5f94d2f3b4c8c9acf1ce01aae75de",
+   "source": "Binance 공지",
+   "since": "2026-12-08",
+   "expires": "2026-12-14",
+   "stats_ko": "새 진입 금지 12/14 08:30 · 자동 정리 12/14 09:00 (세계표준시)",
+   "updated": "2026-12-08 14:52 (한국시간)"
   }
  ]
 }
