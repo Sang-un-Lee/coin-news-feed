@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 20:51 (한국시간)",
+ "updated": "2026-12-20 08:52 (한국시간)",
  "items": [
   {
    "id": "binance-hack-2026-10-29",
@@ -321,6 +321,21 @@
    "expires": "2026-12-23",
    "stats_ko": "유출 약 350만 달러(USDC → DAI 약 347만 개로 바꿈) · 체인 멈춤 12/16 12:56(세계표준시) · 업비트·빗썸 INIT 출금 중단 · 재가동·보상 계획 미정",
    "updated": "2026-12-17 14:52 (한국시간)"
+  },
+  {
+   "id": "gala-hack-2026-12-18",
+   "scope": "coin",
+   "symbol": "GALAUSDT",
+   "level": 2,
+   "category": "hack",
+   "title_ko": "Gala Games(GALA) 브리지 해킹 — 가짜 GALA 대량 발행, 약 450만 달러 빠져나감",
+   "summary_ko": "12월 18일(세계표준시 약 19시) 누군가 Gala Games의 이더리움·솔라나 브리지를 악용해 GALA를 엄청나게 몰래 만들어 내고, 브리지에 있던 다른 코인(포장 비트코인·이더리움 등 약 250만 달러)을 빼내 약 3,000 ETH(약 450만 달러, 약 65억 원)를 챙긴 뒤 자금 세탁 서비스(토네이도 캐시)로 옮겼습니다. GALA 값은 바이낸스에서 8분 만에 약 22% 떨어졌고, 연구자는 지난달 Fusionist(ACE) 해킹과 같은 범인으로 보고 있습니다. Gala 측 공식 설명은 아직 없지만 블록체인 기록으로 해킹이 확인되어 GALA 종목을 감점합니다.",
+   "url": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
+   "source": "The Block",
+   "since": "2026-12-18",
+   "expires": "2026-12-25",
+   "stats_ko": "몰래 발행 GALA 이더리움 35억 개·솔라나 1,844억 개 · 챙긴 돈 약 3,000 ETH(약 450만 달러) · GALA 8분 만에 약 -22%, 24시간 약 -13% · Gala 공식 입장 아직 없음",
+   "updated": "2026-12-20 08:52 (한국시간)"
   }
  ]
 }
