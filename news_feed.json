@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 08:52 (한국시간)",
+ "updated": "2026-12-25 14:53 (한국시간)",
  "items": [
   {
    "id": "binance-hack-2026-10-29",
@@ -509,6 +509,21 @@
    "since": "2026-12-24",
    "stats_ko": "같은 날 태그 부여: BB·JOE·MANTRA·RVN·SAGA·STRAX·TNSR·WAXP (STRAX는 선물 거래가 끝나 제외)",
    "updated": "2026-12-24 14:53 (한국시간)"
+  },
+  {
+   "id": "xcn-hack-2026-12-24",
+   "scope": "coin",
+   "symbol": "XCNUSDT",
+   "level": 2,
+   "category": "hack",
+   "title_ko": "Onyx(XCN) — 체인 해킹, 대부분 막음",
+   "summary_ko": "12월 24일 누군가 Onyx 체인 검증 프로그램의 허점을 이용해 스마트 계약 11곳에서 XCN 60억 개 넘게 빼냈습니다. Onyx는 이 중 약 99.85%를 막아 실제로 이더리움으로 빠져나간 돈은 약 2만 9,200달러(약 4천만 원)이고, 확인된 피해는 모두 물어주겠다고 밝혔습니다. 피해는 작지만 체인 해킹이 확인됐고 브리지와 스테이킹(맡긴 코인) 출금이 임시로 멈춰 있어 XCN 종목을 감점합니다.",
+   "url": "https://www.tokenpost.com/news/technology/82133",
+   "source": "TokenPost",
+   "since": "2026-12-24",
+   "expires": "2026-12-31",
+   "stats_ko": "브리지에 묶인 XCN 약 64.7억 개 · 공격자 주소에 남은 약 1.6억 개(동결 추진 중) · 빠져나간 것 약 997.5만 XCN + 4,987.5 USDC · 브리지 멈춤 12/24 13:13(세계표준시)",
+   "updated": "2026-12-25 14:53 (한국시간)"
   }
  ]
 }
