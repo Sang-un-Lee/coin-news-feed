@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 14:53 (한국시간)",
+ "updated": "2027-01-01 20:52 (한국시간)",
  "items": [
   {
    "id": "binance-hack-2026-10-29",
@@ -84,20 +84,6 @@
    "since": "2026-11-20",
    "stats_ko": "같은 날 태그 부여: BANK·INIT·MITO·ONE·THE·ZIL (MITO는 선물 정산 중이라 제외)",
    "updated": "2026-11-20 20:50 (한국시간)"
-  },
-  {
-   "id": "market-selloff-2026-11-20",
-   "scope": "market",
-   "level": 1,
-   "category": "세계 증시 급락 · 코인 동반 폭락",
-   "title_ko": "미국 증시 급락에 코인 시장 전체 폭락 — 비트코인 5만 6천 달러 아래로",
-   "summary_ko": "11월 20일 엔비디아 등 인공지능 주식이 크게 떨어지면서 코인 시장도 함께 무너졌고, 11월 21일(세계표준시)에는 하락이 더 커졌습니다. 비트코인은 하루 약 10% 떨어져 약 5만 5,800달러로 2024년 9월 이후 가장 낮아졌고, 이더리움·솔라나·XRP·BNB도 모두 약 10% 떨어졌습니다. 가장 크게 떨어진 날이 21일이라 사건 날짜를 21일로 바꿨으며, 시장 전체 악재라 특정 종목 감점은 없습니다.",
-   "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-crashes-below-56000-as-liquidity-squeeze-deepens-crypto-selloff-5043199",
-   "source": "Investing.com",
-   "since": "2026-11-21",
-   "expires": "2026-12-01",
-   "stats_ko": "비트코인 약 -10%(약 5만 5,800달러) · 이더리움 -10% · 솔라나 -10% · XRP -10% · BNB -11% · 하루 청산 약 24억 달러",
-   "updated": "2026-11-21 20:52 (한국시간)"
   },
   {
    "id": "ape-hack-2026-12-02",
@@ -547,13 +533,13 @@
    "level": 2,
    "category": "hack",
    "title_ko": "비트텐서(TAO) 해킹 — 약 22만 9천 TAO 유출, 체인은 다시 정상",
-   "summary_ko": "12월 30일 공격자가 비트텐서 계정 5곳에서 약 22만 9천 TAO(약 3,900만 달러)를 빼내 체인이 멈췄다가 같은 날 다시 정상으로 돌아왔습니다. 재단은 12월 10일에 넣은 지갑 옮기기 기능의 허점이 뚫렸고, 잃은 TAO의 절반 가까이를 이미 돌려줬다고 밝혔습니다. 해킹이 확인되어 TAO 종목을 7일 동안 감점합니다.",
-   "url": "https://www.financialmarkets.com/article/bittensor-says-nearly-half-the-stolen-tao-has-been-repaid-on-the-chain-that-look",
-   "source": "FinancialMarkets.com",
+   "summary_ko": "12월 30일 공격자가 비트텐서 계정 5곳에서 약 22만 9천 TAO(약 3,900만 달러)를 빼내 체인이 멈췄다가 같은 날 다시 정상으로 돌아왔습니다. 재단은 지갑 옮기기 기능에 쓴 외부 프로그램의 허점이 원인으로 보인다고 밝혔는데, 12월 15일에 나온 수정판을 아직 적용하지 않은 상태였습니다. 잃은 TAO의 절반 가까이는 이미 돌려줬다고 했으며, 해킹이 확인되어 TAO 종목을 7일 동안 감점합니다.",
+   "url": "https://www.coininsider.org/news/bittensor-tao-theft-unpatched-flaw-partial-repayment/",
+   "source": "Coin Insider",
    "since": "2026-12-30",
    "expires": "2027-01-06",
    "stats_ko": "체인 밖으로 나간 것 약 15만 9천 TAO · 되찾은 수량은 매체마다 다름(약 7만~9만 1천 TAO) · 나머지는 앞으로 몇 주에 걸쳐 TAO로 물어주겠다고 공동 창업자가 약속 · 체인 정상화 12/31 02:32(한국시간) · 코인베이스는 TAO 입출금 다시 시작, 비트텐서는 코인베이스 손실을 모두 물어줬다고 밝힘(12/31 보도) · 바이낸스 TAO 입출금은 아직 중지(1/1 오후 확인, 재개 예상 1월 2일) · TAO 약 154달러(1/1 오후)",
-   "updated": "2027-01-01 14:53 (한국시간)"
+   "updated": "2027-01-01 20:52 (한국시간)"
   },
   {
    "id": "shib-hack-2026-12-29",
